@@ -7,7 +7,7 @@ CREATE TABLE IF NOT EXISTS occupancy_readings (
     id SERIAL PRIMARY KEY,
     timestamp TIMESTAMPTZ NOT NULL,
     lot_code TEXT NOT NULL,
-    availability_percent REAL NOT NULL
+    percent_available REAL NOT NULL
 );
 
 CREATE INDEX IF NOT EXISTS idx_location_timestamp
