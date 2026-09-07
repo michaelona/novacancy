@@ -7,9 +7,9 @@
 
 ## Features
 - **Live Parking Availability** – View near real-time occupancy updates for campus parking decks.
-- **Onyx Forecasting Engine** – Custom-built machine learning models forecast parking availability up to 48 hours into the future
+- **Onyx Forecasting Engine** – Custom-built machine learning models forecast parking availability up to 48 hours into the future.
 - **Historical Calendar** – Browse historical parking conditions for any day to view trends, special events, holidays, and weather impacts.
-- **Beautiful iOS app** - NoVacancy on iOS provides an intuitive and modern app experience. Designed from the ground up to be glanceable, power efficient, and feature-rich.
+- **Native iOS app** - NoVacancy on iOS provides an intuitive and modern app experience. Designed from the ground up to be glanceable, power efficient, and personalized to each user.
 
 
 ## Meet Onyx
