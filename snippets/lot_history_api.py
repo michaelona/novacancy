@@ -4,13 +4,6 @@ lot_history_api.py
 
 This is a sanitized example of NoVacancy's Flask backend endpoints.
 
-Demonstrates:
-- API-key authentication
-- Input validation
-- Parameterized PostgreSQL queries
-- Database connection management
-- JSON serialization
-
 """
 
 import os
